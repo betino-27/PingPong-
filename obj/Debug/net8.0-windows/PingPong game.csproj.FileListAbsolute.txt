@@ -1,0 +1,18 @@
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\bin\Debug\net8.0-windows\PingPong game.exe
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\bin\Debug\net8.0-windows\PingPong game.deps.json
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\bin\Debug\net8.0-windows\PingPong game.runtimeconfig.json
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\bin\Debug\net8.0-windows\PingPong game.dll
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\bin\Debug\net8.0-windows\PingPong game.pdb
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong_game.Form1.resources
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong_game.Form2.resources
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong_game.Properties.Resources.resources
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong game.csproj.GenerateResource.cache
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong game.AssemblyInfoInputs.cache
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong game.AssemblyInfo.cs
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong game.csproj.CoreCompileInputs.cache
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong game.dll
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\refint\PingPong game.dll
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong game.pdb
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\PingPong game.genruntimeconfig.cache
+C:\Users\Lutho Peza\source\repos\PingPong game\PingPong game\obj\Debug\net8.0-windows\ref\PingPong game.dll
